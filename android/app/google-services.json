@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "765608037757",
+    "project_id": "ponto-app-9bbd4",
+    "storage_bucket": "ponto-app-9bbd4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:765608037757:android:b2d8280e4351265fd3d014",
+        "android_client_info": {
+          "package_name": "ponto.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCw8-RG1vGUwDg5Gvi63koatm-_QQLCys"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
